@@ -1,0 +1,57 @@
+﻿<Window x:Class="BasicoWPF.Ejercicio3"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BasicoWPF"
+        mc:Ignorable="d"
+        Title="Ejercicio3" Height="450" Width="800">
+    <Grid>
+        <!-- Definición de 3 filas iguales -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Definición de 3 columnas iguales -->
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Fila 0 -->
+        <Grid Grid.Row="0" Grid.Column="0">
+            <Button Content='"1"' HorizontalAlignment="Center" VerticalAlignment="Center" Height="145" Width="266"/>
+        </Grid>
+        <Grid Grid.Row="0" Grid.Column="1">
+            <Button Content='"2"' HorizontalAlignment="Center" VerticalAlignment="Center" Height="145" Width="266"/>
+        </Grid>
+        <Grid Grid.Row="0" Grid.Column="2">
+            <Button Content='"3"' HorizontalAlignment="Center" VerticalAlignment="Center" Height="145" Width="266"/>
+        </Grid>
+
+        <!-- Fila 1 -->
+        <Grid Grid.Row="1" Grid.Column="0">
+            <Button Content='"4"' HorizontalAlignment="Center" VerticalAlignment="Center" Height="145" Width="266"/>
+        </Grid>
+        <Grid Grid.Row="1" Grid.Column="1" >
+            <Button Content='"5"' HorizontalAlignment="Center" VerticalAlignment="Center" Height="145" Width="266"/>
+        </Grid>
+        <Grid Grid.Row="1" Grid.Column="2" >
+            <Button Content='"6"' HorizontalAlignment="Center" VerticalAlignment="Center" Height="145" Width="266"/>
+        </Grid>
+
+        <!-- Fila 2 -->
+        <Grid Grid.Row="2" Grid.Column="0" >
+            <Button Content='"7"' HorizontalAlignment="Center" VerticalAlignment="Center" Height="145" Width="266"/>
+        </Grid>
+        <Grid Grid.Row="2" Grid.Column="1" >
+            <Button Content='"8"' HorizontalAlignment="Center" VerticalAlignment="Center" Height="145" Width="266"/>
+        </Grid>
+        <Grid Grid.Row="2" Grid.Column="2" >
+            <TextBox HorizontalAlignment="Center" VerticalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap" Text="TEXTO" BorderBrush="{x:Null}" FontSize="20"/>
+        </Grid>
+    </Grid>
+</Window>
